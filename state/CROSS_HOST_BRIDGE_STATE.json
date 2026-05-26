@@ -1,0 +1,9 @@
+{
+    "bridge_type": "READ_ONLY_APPEND_ONLY",
+    "windows_export_ready": true,
+    "ubuntu_import_ready": false,
+    "bidirectional_sync_enabled": false,
+    "runtime_authority_shared": false,
+    "distributed_runtime_claimed": false,
+    "reconciliation_mutation_enabled": false
+}

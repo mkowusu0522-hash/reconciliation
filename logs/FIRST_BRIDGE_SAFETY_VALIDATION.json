@@ -1,0 +1,17 @@
+{
+    "validated_at_utc": "2026-05-26T12:08:16.9846110Z",
+    "checks": {
+        "runtime_mutation_performed": false,
+        "ubuntu_mutation_performed": false,
+        "synchronization_enabled": false,
+        "bidirectional_writes_exist": false,
+        "hidden_automation_exists": false,
+        "distributed_runtime_assumptions_introduced": false
+    },
+    "evidence": {
+        "manifest_flag": "runtime_mutation_performed=false in WINDOWS_EXPORT_MANIFEST.json",
+        "ubuntu_staging": "bridge_exports/ubuntu is empty",
+        "automation_scan": "no .ps1/.sh/.py/.bat/.cmd files under reconciliation",
+        "bridge_state": "state/CROSS_HOST_BRIDGE_STATE.json disables bidirectional sync and mutation"
+    }
+}

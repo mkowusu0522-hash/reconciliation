@@ -1,0 +1,103 @@
+{
+  "export_type": "recovery_probe_surface",
+  "exported_at_utc": "2026-05-26T12:05:07.6073880Z",
+  "generated_at": "2026-05-26T07:25:56",
+  "aggregate": {
+    "PASS": 41,
+    "FAIL": 0,
+    "UNKNOWN": 0,
+    "NO_NEW_DATA": 1
+  },
+  "domains": [
+    {
+      "domain": "RUN_001",
+      "dependency_class": "VERIFIED_RUNTIME",
+      "probes": {
+        "freshness_verification": "PASS",
+        "recovery_verification": "PASS",
+        "continuity_verification": "PASS"
+      },
+      "freshness_evidence": {
+        "reason": "freshness paths current",
+        "last_successful_ingest": null,
+        "integrity_status": "unverified",
+        "continuation_lock_verified": false
+      }
+    },
+    {
+      "domain": "RUN_002",
+      "dependency_class": "EXPLICITLY_OPERATOR_DEPENDENT",
+      "probes": {
+        "freshness_verification": "NO_NEW_DATA",
+        "recovery_verification": "PASS",
+        "continuity_verification": "PASS"
+      },
+      "freshness_evidence": {
+        "reason": "no synchronized append dates available",
+        "last_successful_ingest": "2026-05-22T18:15:00.442454-04:00",
+        "integrity_status": "aligned",
+        "continuation_lock_verified": true
+      }
+    },
+    {
+      "domain": "v1_live_ops",
+      "dependency_class": "VERIFIED_RUNTIME",
+      "probes": {
+        "freshness_verification": "PASS",
+        "recovery_verification": "PASS",
+        "continuity_verification": "PASS"
+      },
+      "freshness_evidence": {
+        "reason": "freshness paths current",
+        "last_successful_ingest": null,
+        "integrity_status": "unverified",
+        "continuation_lock_verified": false
+      }
+    },
+    {
+      "domain": "engine",
+      "dependency_class": "EXPLICITLY_OPERATOR_DEPENDENT",
+      "probes": {
+        "freshness_verification": "PASS",
+        "recovery_verification": "PASS",
+        "continuity_verification": "PASS"
+      },
+      "freshness_evidence": {
+        "reason": "freshness paths current",
+        "last_successful_ingest": null,
+        "integrity_status": "unverified",
+        "continuation_lock_verified": false
+      }
+    },
+    {
+      "domain": "GMAT recurrence",
+      "dependency_class": "EXPLICITLY_OPERATOR_DEPENDENT",
+      "probes": {
+        "freshness_verification": "PASS",
+        "recovery_verification": "PASS",
+        "continuity_verification": "PASS"
+      },
+      "freshness_evidence": {
+        "reason": "freshness paths current",
+        "last_successful_ingest": null,
+        "integrity_status": "unverified",
+        "continuation_lock_verified": false
+      }
+    },
+    {
+      "domain": "quiet recurrence",
+      "dependency_class": "EXPLICITLY_OPERATOR_DEPENDENT",
+      "probes": {
+        "freshness_verification": "PASS",
+        "recovery_verification": "PASS",
+        "continuity_verification": "PASS"
+      },
+      "freshness_evidence": {
+        "reason": "freshness paths current",
+        "last_successful_ingest": null,
+        "integrity_status": "unverified",
+        "continuation_lock_verified": false
+      }
+    }
+  ]
+}

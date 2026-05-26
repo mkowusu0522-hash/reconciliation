@@ -1,0 +1,14 @@
+{
+    "windows_host": {
+        "role": "operational_continuity_substrate",
+        "authority_level": "runtime_origin"
+    },
+    "ubuntu_host": {
+        "role": "validation_reproducibility_baseline",
+        "authority_level": "read_only_validation"
+    },
+    "reconciliation_layer": {
+        "role": "bounded_cross_host_observer",
+        "authority_level": "non_mutating"
+    }
+}

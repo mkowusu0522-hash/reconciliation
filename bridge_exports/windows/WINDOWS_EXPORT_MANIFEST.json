@@ -1,0 +1,43 @@
+{
+  "export_time_utc": "2026-05-26T12:08:16.9846110Z",
+  "export_batch_id": "20260526T120507Z",
+  "exported_files": [
+    "bridge_exports/windows/20260526T120507Z/canonical_semantic_snapshot.json",
+    "bridge_exports/windows/20260526T120507Z/sovereign_continuity_snapshot.json",
+    "bridge_exports/windows/20260526T120507Z/recovery_probe_snapshot.json",
+    "bridge_exports/windows/20260526T120507Z/loop_heartbeat_snapshot.json",
+    "bridge_exports/windows/20260526T120507Z/runtime_state_snapshot.json",
+    "bridge_exports/windows/20260526T120507Z/longitudinal_runtime_snapshot.json",
+    "bridge_exports/windows/20260526T120507Z/contradiction_lifecycle_snapshot.json"
+  ],
+  "source_paths": {
+    "bridge_exports/windows/20260526T120507Z/canonical_semantic_snapshot.json": "active_substrate/interface/CANONICAL_SEMANTIC_STATE.json",
+    "bridge_exports/windows/20260526T120507Z/sovereign_continuity_snapshot.json": "active_substrate/interface/SOVEREIGN_CONTINUITY_STATE.json",
+    "bridge_exports/windows/20260526T120507Z/recovery_probe_snapshot.json": "active_substrate/interface/RECOVERY_PROBE_STATE.json",
+    "bridge_exports/windows/20260526T120507Z/loop_heartbeat_snapshot.json": "active_substrate/interface/LOOP_HEARTBEAT_STATE.json",
+    "bridge_exports/windows/20260526T120507Z/runtime_state_snapshot.json": "active_substrate/interface/runtime_state.json",
+    "bridge_exports/windows/20260526T120507Z/longitudinal_runtime_snapshot.json": "active_substrate/interface/LONGITUDINAL_RUNTIME_TRACKER.json",
+    "bridge_exports/windows/20260526T120507Z/contradiction_lifecycle_snapshot.json": "active_substrate/interface/CONTRADICTION_LIFECYCLE_STATE.json"
+  },
+  "source_hashes": {
+    "bridge_exports/windows/20260526T120507Z/canonical_semantic_snapshot.json": "4247f552806afa6dbaed5c76ba9e2572f9690d519ff984ea5a17d0c2367e0d64",
+    "bridge_exports/windows/20260526T120507Z/sovereign_continuity_snapshot.json": "7214c44fb9a9edc1bebddd5e20234e451f2738d2f1d0b76bf7c98f1eb55a7509",
+    "bridge_exports/windows/20260526T120507Z/recovery_probe_snapshot.json": "690ea2334ceb8c9ffa3825a6c4718ea62f6c8ef97d0fe381972f581f1fb0f711",
+    "bridge_exports/windows/20260526T120507Z/loop_heartbeat_snapshot.json": "b7e9ac4ff32d714ed49d1f294855bc027b731d1bdf081c5521b431b25a8f4b86",
+    "bridge_exports/windows/20260526T120507Z/runtime_state_snapshot.json": "ee103c777112252c2de5a02c8e32322e75af0a25235b574a22c5145773bbaa87",
+    "bridge_exports/windows/20260526T120507Z/longitudinal_runtime_snapshot.json": "48470472d54f2191c19be420517645550459425d4049edb01e4026f3be8bfc23",
+    "bridge_exports/windows/20260526T120507Z/contradiction_lifecycle_snapshot.json": "0b8ecf1dc291fceb0bca8e9d7ce3269795fed026398a8810880f5549b5eec4e4"
+  },
+  "export_hashes": {
+    "bridge_exports/windows/20260526T120507Z/canonical_semantic_snapshot.json": "106c1dea6005781df2a6aa5ac4cadfd595a9fd75af17f11d7e935bd6c140dcdf",
+    "bridge_exports/windows/20260526T120507Z/sovereign_continuity_snapshot.json": "a7cd92717fad0749752a0837aa3dc97a9af15930c39d0389e17385637a802eac",
+    "bridge_exports/windows/20260526T120507Z/recovery_probe_snapshot.json": "8c89ea0a005fd902f1f85b03a6d4f6d43c942636580ebd297c697d7461db129d",
+    "bridge_exports/windows/20260526T120507Z/loop_heartbeat_snapshot.json": "452f463af31ffdc35eacedee86258771bf907bc32af85b0fc8c5258de4f5a243",
+    "bridge_exports/windows/20260526T120507Z/runtime_state_snapshot.json": "e0274f854ee9516edc281b362c5fdd7f8456c452259a70516c78c6304ab69170",
+    "bridge_exports/windows/20260526T120507Z/longitudinal_runtime_snapshot.json": "403a016d9dfe218900a3c53873f676bf3a80eeb62b24ec4f2346ed67eb76577c",
+    "bridge_exports/windows/20260526T120507Z/contradiction_lifecycle_snapshot.json": "a639c17fb41a56db0532ff140a849b49270424bbd21ceca960ee2f900b7ebe65"
+  },
+  "runtime_mutation_performed": false,
+  "export_mode": "READ_ONLY_APPEND_ONLY",
+  "authority": "non_authoritative_copy"
+}

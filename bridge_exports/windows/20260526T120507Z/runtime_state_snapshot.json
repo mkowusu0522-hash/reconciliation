@@ -1,0 +1,155 @@
+{
+  "export_type": "operational_continuity_summary_surface",
+  "exported_at_utc": "2026-05-26T12:05:07.8302984Z",
+  "generated_at": "2026-05-26T07:25:14",
+  "required_sources": {
+    "active_index": true,
+    "recurgence_summary": true,
+    "health": true,
+    "alerts": true,
+    "unified": true,
+    "schema": true,
+    "app_js": true
+  },
+  "scheduler": [
+    {
+      "task": "Validation_Run001_Daily_Update",
+      "exists": "true",
+      "last_result": "0",
+      "status": "healthy",
+      "raw_status": "Ready"
+    },
+    {
+      "task": "V1 Live Ops Daily Maintenance",
+      "exists": "true",
+      "last_result": "0",
+      "status": "healthy",
+      "raw_status": "Ready"
+    },
+    {
+      "task": "SOJACI Morning Operational Orientation",
+      "exists": "true",
+      "last_result": "-196608",
+      "status": "failed",
+      "raw_status": "Ready"
+    }
+  ],
+  "canonical_files": [
+    {
+      "path": "engine/app.py",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-25T13:17:25"
+    },
+    {
+      "path": "engine/live/run_manifest.jsonl",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-26T07:10:16"
+    },
+    {
+      "path": "engine/run_live_cycle.py",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-24T18:51:06"
+    },
+    {
+      "path": "engine/start_engine.py",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-03-19T23:02:19"
+    },
+    {
+      "path": "run-001/RUN_001_CONFIG.json",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-01T13:21:52"
+    },
+    {
+      "path": "run-001/VALIDATION_LOG.md",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-25T18:07:03"
+    },
+    {
+      "path": "run-001/calendar_discipline.log",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-25T18:07:03"
+    },
+    {
+      "path": "run-001/update_validation_log.py",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-20T18:06:14"
+    },
+    {
+      "path": "run-002/RUN_002_COHORT_COMPARISON.md",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-22T18:15:00"
+    },
+    {
+      "path": "run-002/RUN_002_CONTINUATION_LOCK_2026-05-22.md",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-22T18:28:26"
+    },
+    {
+      "path": "run-002/RUN_002_STATE.json",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-22T18:15:00"
+    },
+    {
+      "path": "run-002/RUN_002_VALIDATION_LOG.md",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-22T18:15:00"
+    },
+    {
+      "path": "run-002/check_append_integrity.py",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-14T09:13:58"
+    },
+    {
+      "path": "run-002/run_002_daily_ingest.py",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-19T17:09:14"
+    },
+    {
+      "path": "v1_live_ops/00_registry/active_workflow_registry.csv",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-24T11:05:36"
+    },
+    {
+      "path": "v1_live_ops/00_registry/escalation_trigger_registry.csv",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-22T12:04:55"
+    },
+    {
+      "path": "v1_live_ops/04_cadence/daily_operating_review_log.csv",
+      "exists": "true",
+      "freshness": "current",
+      "mtime": "2026-05-25T07:00:01"
+    },
+    {
+      "path": "v1_live_ops/daily_live_ops_maintenance.py",
+      "exists": "true",
+      "freshness": "stale",
+      "mtime": "2026-05-22T12:53:50"
+    }
+  ],
+  "assumption_summary": {
+    "verified": 2,
+    "structurally_enforced": 0,
+    "operator_dependent": 1,
+    "unverified": 5,
+    "fragile": 1,
+    "invalid": 0
+  }
+}

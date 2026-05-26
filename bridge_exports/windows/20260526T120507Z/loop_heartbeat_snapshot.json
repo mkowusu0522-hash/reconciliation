@@ -1,0 +1,18 @@
+{
+  "export_type": "heartbeat_integrity_surface",
+  "exported_at_utc": "2026-05-26T12:05:07.7214597Z",
+  "last_execution": "2026-05-26T07:25:58",
+  "runtime_verdict": "PASS",
+  "probe_verdict": "PASS",
+  "continuity_regenerated": true,
+  "semantic_reconciliation_verdict": "PASS",
+  "contradiction_count": 0,
+  "failure_classification": {
+    "scheduler_failure": false,
+    "recurrence_failure": false,
+    "projection_failure": false,
+    "offline_degradation": false,
+    "state_corruption": false
+  },
+  "runtime_hash": "2b3bfab7b6c0146e"
+}

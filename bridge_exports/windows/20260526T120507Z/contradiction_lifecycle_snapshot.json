@@ -1,0 +1,209 @@
+{
+  "export_type": "contradiction_lifecycle_surface",
+  "exported_at_utc": "2026-05-26T12:05:08.0507887Z",
+  "generated_at": "2026-05-26T07:25:57",
+  "retention_days": 7,
+  "summary": {
+    "active_count": 0,
+    "resolved_count": 28
+  },
+  "active": [],
+  "archive": [
+    {
+      "id": "RUN_002::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:25:57",
+      "resolved_at": "2026-05-26T07:25:57"
+    },
+    {
+      "id": "RUN_002::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:25:57",
+      "resolved_at": "2026-05-26T07:25:57"
+    },
+    {
+      "id": "RUN_002::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:10:53",
+      "resolved_at": "2026-05-26T07:10:53"
+    },
+    {
+      "id": "RUN_002::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:10:53",
+      "resolved_at": "2026-05-26T07:10:53"
+    },
+    {
+      "id": "RUN_002::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:07:06",
+      "resolved_at": "2026-05-26T07:07:06"
+    },
+    {
+      "id": "RUN_002::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:07:06",
+      "resolved_at": "2026-05-26T07:07:06"
+    },
+    {
+      "id": "RUN_002::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:02:59",
+      "resolved_at": "2026-05-26T07:02:59"
+    },
+    {
+      "id": "RUN_002::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T07:02:59",
+      "resolved_at": "2026-05-26T07:02:59"
+    },
+    {
+      "id": "RUN_002::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-26T02:20:02",
+      "resolved_at": "2026-05-26T02:20:02"
+    },
+    {
+      "id": "RUN_002::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-25T19:47:09",
+      "resolved_at": "2026-05-25T19:47:09"
+    },
+    {
+      "id": "RUN_002::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-25T19:42:15",
+      "resolved_at": "2026-05-25T19:42:15"
+    },
+    {
+      "id": "RUN_002::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-25T19:39:28",
+      "resolved_at": "2026-05-25T19:39:28"
+    },
+    {
+      "id": "engine::failed_domains::source failed state contradicted by reconciled runtime/probe truth",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:09:30",
+      "resolved_at": "2026-05-24T16:09:30"
+    },
+    {
+      "id": "engine::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:09:30",
+      "resolved_at": "2026-05-24T16:09:30"
+    },
+    {
+      "id": "engine::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:09:30",
+      "resolved_at": "2026-05-24T16:09:30"
+    },
+    {
+      "id": "engine::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:09:30",
+      "resolved_at": "2026-05-24T16:09:30"
+    },
+    {
+      "id": "engine::failed_domains::source failed state contradicted by reconciled runtime/probe truth",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:03:04",
+      "resolved_at": "2026-05-24T16:03:04"
+    },
+    {
+      "id": "engine::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:03:04",
+      "resolved_at": "2026-05-24T16:03:04"
+    },
+    {
+      "id": "engine::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:03:04",
+      "resolved_at": "2026-05-24T16:03:04"
+    },
+    {
+      "id": "engine::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T16:03:04",
+      "resolved_at": "2026-05-24T16:03:04"
+    },
+    {
+      "id": "engine::failed_domains::source failed state contradicted by reconciled runtime/probe truth",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T15:38:14",
+      "resolved_at": "2026-05-24T15:38:14"
+    },
+    {
+      "id": "engine::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T15:38:14",
+      "resolved_at": "2026-05-24T15:38:14"
+    },
+    {
+      "id": "engine::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T15:38:14",
+      "resolved_at": "2026-05-24T15:38:14"
+    },
+    {
+      "id": "engine::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T15:38:14",
+      "resolved_at": "2026-05-24T15:38:14"
+    },
+    {
+      "id": "engine::failed_domains::source failed state contradicted by reconciled runtime/probe truth",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T14:57:09",
+      "resolved_at": "2026-05-24T14:57:09"
+    },
+    {
+      "id": "engine::governance_stop_condition::governance stop condition diverged from canonical failed/stale evaluation",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T14:57:09",
+      "resolved_at": "2026-05-24T14:57:09"
+    },
+    {
+      "id": "engine::recovery_stop_condition::recovery stop-condition flag diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T14:57:09",
+      "resolved_at": "2026-05-24T14:57:09"
+    },
+    {
+      "id": "engine::bounded_actions::bounded action presence diverged from canonical governance block",
+      "status": "resolved",
+      "classification": "semantically_artificial",
+      "detected_at": "2026-05-24T14:57:09",
+      "resolved_at": "2026-05-24T14:57:09"
+    }
+  ]
+}

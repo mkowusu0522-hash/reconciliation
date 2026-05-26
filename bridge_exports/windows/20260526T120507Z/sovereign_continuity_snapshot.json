@@ -1,0 +1,27 @@
+{
+  "export_type": "continuity_status_surface",
+  "exported_at_utc": "2026-05-26T12:05:07.4907706Z",
+  "generated_at": "2026-05-26T07:25:58",
+  "runtime_continuity": {
+    "active_domains": [
+      "GMAT recurrence",
+      "RUN_001",
+      "RUN_002",
+      "engine",
+      "quiet recurrence",
+      "v1_live_ops"
+    ],
+    "failed_domains": [],
+    "stale_domains": [],
+    "drifted_domains": []
+  },
+  "semantic_reconciliation": {
+    "verdict": "PASS",
+    "contradiction_count": 0,
+    "lifecycle": {
+      "active_count": 0,
+      "resolved_count": 28
+    }
+  },
+  "final_sovereignty_classification": "PARTIAL SOVEREIGNTY"
+}

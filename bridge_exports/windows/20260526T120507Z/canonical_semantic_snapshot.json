@@ -1,0 +1,21 @@
+{
+  "export_type": "semantic_verdict_surface",
+  "exported_at_utc": "2026-05-26T12:05:07.3470024Z",
+  "generated_at": "2026-05-26T07:25:57",
+  "verdict": "PASS",
+  "contradiction_count": 0,
+  "canonical": {
+    "active_domains": [
+      "GMAT recurrence",
+      "RUN_001",
+      "RUN_002",
+      "engine",
+      "quiet recurrence",
+      "v1_live_ops"
+    ],
+    "failed_domains": [],
+    "stale_domains": [],
+    "drifted_domains": [],
+    "governance_blocks": []
+  }
+}
