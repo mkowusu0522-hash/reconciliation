@@ -1,0 +1,10 @@
+{
+  "remote_repository_created": false,
+  "local_boundary_intact": true,
+  "runtime_authority_shared": false,
+  "bidirectional_sync_enabled": false,
+  "ubuntu_visibility_enabled": false,
+  "distributed_runtime_claimed": false,
+  "reconciliation_role": "bounded_cross_host_observer",
+  "bridge_mode": "READ_ONLY_APPEND_ONLY"
+}
